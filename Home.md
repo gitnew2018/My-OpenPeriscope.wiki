@@ -13,15 +13,25 @@ You should see something like this:
 ```
 npm install
 ```
-result:
-![result](https://user-images.githubusercontent.com/37026885/42737947-e638bf88-887b-11e8-8c18-17edb78b99cd.png)
+result:<br />
+![result](https://user-images.githubusercontent.com/37026885/42737947-e638bf88-887b-11e8-8c18-17edb78b99cd.png)<br />
+or this:<br />
+![result](https://user-images.githubusercontent.com/37026885/44466633-07cff180-a621-11e8-939f-fa9146b3ef0a.jpg)
 
 tip.  you can type ```cmd``` in folder location path and press enter to start command prompt in this directory.
 ![screenshot](https://user-images.githubusercontent.com/37026885/42737915-4dad9be4-887b-11e8-8738-71b1220e4b43.png)
 
 # Option 1
 
-Just move all files from source folder to unpacked nwjs folder and it should work. You can also paste there your old `userdata` folder from previous instalations.
+Just move all files from source folder to unpacked nwjs folder and it should work(except chat, you need to install ws from step 4). You can also paste there your old `userdata` folder from previous instalations.
+
+Before web socket installaton:<br />
+![folder](https://user-images.githubusercontent.com/37026885/44465622-63e54680-a61e-11e8-86b9-44ea0b576452.jpg)
+
+After web socket installaton:<br />
+![clipboard04](https://user-images.githubusercontent.com/37026885/44466868-9d6b8100-a621-11e8-96f1-686073552a46.jpg)
+<br />
+![clipboard05](https://user-images.githubusercontent.com/37026885/44466962-ef140b80-a621-11e8-9359-db3862b1b6ab.jpg)
 
 It's easier to edit files and update this way, just replace file with updated version of it.
 
