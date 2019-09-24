@@ -11,9 +11,14 @@ Download all source files from this github repository, unpack it. Move all of th
 Run nw.exe and you should see this:
 ![clipboard05](https://user-images.githubusercontent.com/37026885/64491147-25401f80-d265-11e9-883b-e52c608de0d3.jpg)
 
-When you sign in, everything **except chat** should work. You can also paste there your old `userdata` folder from previous instalations.
+When you sign in, everything **except chat** and opening broadcasts should work. You can also paste there your old `userdata` folder from previous instalations but only if you updated files from repository, might not work if updated nwjs.
 
 To update MY-OpenPeriscope just put the new files into the folder and overwrite if necessary.
+
+# Opening broadcasts
+
+Nwjs is shipped without neccessary codecs, download [nwjs-ffmpeg-prebuilt
+](https://github.com/iteufel/nwjs-ffmpeg-prebuilt/releases) and replace the one in your folder.
 
 # The Chat
 
